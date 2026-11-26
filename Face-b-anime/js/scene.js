@@ -1,13 +1,31 @@
-let button = document.querySelector(".principal")
+const button = document.querySelector(".interrupteur")
+button .addEventListener("click", () =>  {
+    console.log ("ok pour click")
+    
+    const elementAChanger = document.querySelector (".platine")
 
-console.log( button)
-
-button.style.background = "red"
+    elementAChanger.style.background = "red"
+} )
 
 const mainTitle = document.querySelector (".main-title")
 
 mainTitle.style.color = "red"
 
-const infosPratique = document.querySelector (".infos")
 
-infosPratique.style.fontSize = "1px"
+
+const scene = document.querySelector ("#scene")
+console.log(scene)
+
+
+
+const interrupteur =  document.querySelector(".interrupteur")
+console.log (interrupteur)
+
+let texte = document.querySelector("#libelle-scene")
+console.log(texte)
+
+interrupteur.addEventListener ("click", () =>  {
+    console.log ("j'ai ete clicke")
+
+    scene.classList.add("allumee")
+})
